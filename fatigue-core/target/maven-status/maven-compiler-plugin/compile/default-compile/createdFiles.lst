@@ -1,0 +1,6 @@
+com/crane/fatigue/core/service/FatigueCalculationService$ChunkDamageResult.class
+com/crane/fatigue/core/algorithm/MinerRule.class
+com/crane/fatigue/core/service/ParallelFatigueCalculationService.class
+com/crane/fatigue/core/algorithm/RainflowCounting.class
+com/crane/fatigue/core/service/FatigueCalculationService.class
+com/crane/fatigue/core/service/ParallelFatigueCalculationService$ChunkDamageResult.class

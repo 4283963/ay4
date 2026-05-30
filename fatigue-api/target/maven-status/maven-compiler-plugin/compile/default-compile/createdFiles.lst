@@ -1,0 +1,11 @@
+com/crane/fatigue/api/FatigueApiApplication.class
+com/crane/fatigue/api/repository/CalculationTaskRepository.class
+com/crane/fatigue/api/service/FatigueCalculationExecutorService.class
+com/crane/fatigue/api/exception/GlobalExceptionHandler.class
+com/crane/fatigue/api/config/FatigueCalculationConfig.class
+com/crane/fatigue/api/repository/FatigueResultRepository.class
+com/crane/fatigue/api/controller/FatigueCalculationController.class
+com/crane/fatigue/api/service/TaskSchedulerService.class
+com/crane/fatigue/api/entity/FatigueResultEntity.class
+com/crane/fatigue/api/util/TestDataGenerator.class
+com/crane/fatigue/api/entity/CalculationTaskEntity.class

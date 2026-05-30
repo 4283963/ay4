@@ -1,0 +1,11 @@
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/util/TestDataGenerator.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/controller/FatigueCalculationController.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/repository/CalculationTaskRepository.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/service/FatigueCalculationExecutorService.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/FatigueApiApplication.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/entity/CalculationTaskEntity.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/service/TaskSchedulerService.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/exception/GlobalExceptionHandler.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/repository/FatigueResultRepository.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/config/FatigueCalculationConfig.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-api/src/main/java/com/crane/fatigue/api/entity/FatigueResultEntity.java

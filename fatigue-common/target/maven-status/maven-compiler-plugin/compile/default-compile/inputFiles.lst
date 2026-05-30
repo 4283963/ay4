@@ -1,0 +1,8 @@
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/model/CalculationTask.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/model/FatigueResult.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/model/MaterialProperty.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/constant/FatigueConstants.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/util/CsvParserUtil.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/model/StressTimeSeries.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/model/TemperatureBrittlenessTable.java
+/Users/kl/Documents/trae_projects1/ay4/fatigue-common/src/main/java/com/crane/fatigue/common/model/RainflowCycle.java
